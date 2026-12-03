@@ -31,13 +31,13 @@ class ErrorBoundary extends Component<Props, State> {
       return (
         <div style={{
           minHeight: '100vh',
-          backgroundColor: '#599180',
+          backgroundColor: '#EAF2EE',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
           padding: '24px',
-          fontFamily: 'sans-serif',
-          color: '#0F172A'
+          fontFamily: "'Plus Jakarta Sans', sans-serif",
+          color: '#0C3559'
         }}>
           <div style={{
             background: 'rgba(255, 255, 255, 0.95)',
